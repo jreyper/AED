@@ -2,22 +2,22 @@ package aula.tareas.repository;
 
 import aula.tareas.entity.TareaEntityXml;
 import aula.tareas.modelo.Tarea;
-import aula.tareas.mapper.TareaMapperXml;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Repository;
 import com.fasterxml.jackson.annotation.JsonRootName;
 import tools.jackson.dataformat.xml.XmlMapper;
 import tools.jackson.dataformat.xml.annotation.JacksonXmlElementWrapper;
 import tools.jackson.dataformat.xml.annotation.JacksonXmlProperty;
-
-import java.nio.file.*;
-import java.util.*;
+import java.nio.file.Path;
+import java.util.List;
 
 @Repository
 @Qualifier("tareaRepositoryXml")
 public class TareaRepositoryXml extends RepositorioTareaFichero {
     private final Path path;
-    private final XmlMapper mapper = XmlMapper.builder().defaultUseWrapper(false).build();
+    private final XmlMapper mapper = XmlMapper.builder()
+            .defaultUseWrapper(false)
+            .build();
 
     public TareaRepositoryXml() {
         this(Path.of("data", "tarea.xml"));
@@ -33,8 +33,7 @@ public class TareaRepositoryXml extends RepositorioTareaFichero {
         @JacksonXmlProperty(localName = "tarea")
         private List<TareaEntityXml> tareas;
 
-        public DocumentoXml() {
-        }
+        public DocumentoXml() {}
 
         public DocumentoXml(List<TareaEntityXml> tareas) {
             this.tareas = tareas;
@@ -49,24 +48,15 @@ public class TareaRepositoryXml extends RepositorioTareaFichero {
         }
     }
 
+    @Override
     List<Tarea> readAll() {
-        try {
-            if (!Files.exists(path) || Files.size(path) == 0) return new ArrayList<>();
-            DocumentoXml d = mapper.readValue(path.toFile(), DocumentoXml.class);
-            if (d.getTareas() == null) return new ArrayList<>();
-            return d.getTareas().stream().map(TareaMapperXml::toDomain).collect(java.util.stream.Collectors.toCollection(ArrayList::new));
-        } catch (Exception e) {
-            throw new RuntimeException(e);
-        }
+        // TODO: Leer el documento XML y recuperar sus tareas.
+        throw new UnsupportedOperationException("Pendiente de implementar");
     }
 
+    @Override
     void writeAll(List<Tarea> tareas) {
-        try {
-            Path parent = path.getParent();
-            if (parent != null) Files.createDirectories(parent);
-            mapper.writeValue(path.toFile(), new DocumentoXml(tareas.stream().map(TareaMapperXml::toEntity).toList()));
-        } catch (Exception e) {
-            throw new RuntimeException(e);
-        }
+        // TODO: Convertir las tareas y escribir el documento XML.
+        throw new UnsupportedOperationException("Pendiente de implementar");
     }
 }

@@ -1,12 +1,11 @@
 package aula.tareas.repository;
 
 import aula.tareas.modelo.Tarea;
-import aula.tareas.entity.TareaEntityOrm;
-import aula.tareas.mapper.TareaMapperOrm;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Repository;
 
-import java.util.*;
+import java.util.List;
+import java.util.Optional;
 
 @Repository
 @Qualifier("tareaRepositoryOrm")
@@ -17,29 +16,33 @@ public class TareaRepositoryOrm implements ITareaRepository {
         this.jpa = jpa;
     }
 
+    @Override
     public List<Tarea> findAll() {
-        return jpa.findAll().stream().map(TareaMapperOrm::toDomain).toList();
+        // TODO: Recuperar las tareas de este almacenamiento.
+        throw new UnsupportedOperationException("Pendiente de implementar");
     }
 
+    @Override
     public Optional<Tarea> findById(long id) {
-        return jpa.findById(id).map(TareaMapperOrm::toDomain);
+        // TODO: Buscar una tarea por identificador.
+        throw new UnsupportedOperationException("Pendiente de implementar");
     }
 
+    @Override
     public Tarea create(Tarea tarea) {
-        TareaEntityOrm e = jpa.save(TareaMapperOrm.toEntity(tarea));
-        return TareaMapperOrm.toDomain(e);
+        // TODO: Guardar la tarea nueva y devolverla con su identificador.
+        throw new UnsupportedOperationException("Pendiente de implementar");
     }
 
+    @Override
     public Optional<Tarea> update(Tarea tarea) {
-        return jpa.findById(tarea.identificador()).map(e -> {
-            e.setNombreTarea(tarea.nombre());
-            return TareaMapperOrm.toDomain(jpa.save(e));
-        });
+        // TODO: Actualizar una tarea existente.
+        throw new UnsupportedOperationException("Pendiente de implementar");
     }
 
+    @Override
     public boolean delete(long id) {
-        if (!jpa.existsById(id)) return false;
-        jpa.deleteById(id);
-        return true;
+        // TODO: Eliminar la tarea y comunicar si existía.
+        throw new UnsupportedOperationException("Pendiente de implementar");
     }
 }

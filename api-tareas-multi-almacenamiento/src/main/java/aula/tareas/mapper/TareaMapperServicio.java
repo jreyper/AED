@@ -4,14 +4,15 @@ import aula.tareas.api.TareaRequest;
 import aula.tareas.modelo.Tarea;
 
 public final class TareaMapperServicio {
-    private TareaMapperServicio() {
-    }
+    private TareaMapperServicio() {}
 
     public static Tarea toDomain(TareaRequest request) {
-        return toDomain(null, request);
+        // TODO: Convertir al tipo de destino.
+        throw new UnsupportedOperationException("Pendiente de implementar");
     }
 
-    public static Tarea toDomain(Long id, TareaRequest request) {
-        return new Tarea(id, request.titulo());
+    public static Tarea toDomain(long id, TareaRequest request) {
+        // TODO: Convertir al tipo de destino.
+        throw new UnsupportedOperationException("Pendiente de implementar");
     }
 }

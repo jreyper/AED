@@ -4,14 +4,15 @@ import aula.tareas.entity.TareaEntityXml;
 import aula.tareas.modelo.Tarea;
 
 public final class TareaMapperXml {
-    private TareaMapperXml() {
-    }
+    private TareaMapperXml() {}
 
     public static TareaEntityXml toEntity(Tarea tarea) {
-        return new TareaEntityXml(tarea.identificador(), tarea.nombre());
+        // TODO: Convertir al tipo de destino.
+        throw new UnsupportedOperationException("Pendiente de implementar");
     }
 
     public static Tarea toDomain(TareaEntityXml entity) {
-        return new Tarea(entity.getIdTarea(), entity.getNombreTarea());
+        // TODO: Convertir al tipo de destino.
+        throw new UnsupportedOperationException("Pendiente de implementar");
     }
 }

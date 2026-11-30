@@ -2,45 +2,41 @@ package aula.tareas.repository;
 
 import aula.tareas.modelo.Tarea;
 
-import java.util.*;
+import java.util.List;
+import java.util.Optional;
 
+/** CRUD compartido por los formatos de fichero, con lectura del fichero en cada operación. */
 abstract class RepositorioTareaFichero implements ITareaRepository {
     abstract List<Tarea> readAll();
-
     abstract void writeAll(List<Tarea> tareas);
 
+    @Override
     public synchronized List<Tarea> findAll() {
-        return readAll();
+        // TODO: Leer el documento XML y recuperar sus tareas.
+        throw new UnsupportedOperationException("Pendiente de implementar");
     }
 
+    @Override
     public synchronized Optional<Tarea> findById(long id) {
-        return readAll().stream().filter(t -> t.identificador() == id).findFirst();
+        // TODO: Buscar una tarea por identificador.
+        throw new UnsupportedOperationException("Pendiente de implementar");
     }
 
+    @Override
     public synchronized Tarea create(Tarea tarea) {
-        List<Tarea> tareas = readAll();
-        long id = tareas.stream().mapToLong(Tarea::identificador).max().orElse(0) + 1;
-        Tarea nueva = new Tarea(id, tarea.nombre());
-        tareas.add(nueva);
-        writeAll(tareas);
-        return nueva;
+        // TODO: Guardar la tarea nueva y devolverla con su identificador.
+        throw new UnsupportedOperationException("Pendiente de implementar");
     }
 
+    @Override
     public synchronized Optional<Tarea> update(Tarea tarea) {
-        List<Tarea> tareas = readAll();
-        for (int i = 0; i < tareas.size(); i++)
-            if (tareas.get(i).identificador().equals(tarea.identificador())) {
-                tareas.set(i, tarea);
-                writeAll(tareas);
-                return Optional.of(tarea);
-            }
-        return Optional.empty();
+        // TODO: Actualizar una tarea existente.
+        throw new UnsupportedOperationException("Pendiente de implementar");
     }
 
+    @Override
     public synchronized boolean delete(long id) {
-        List<Tarea> tareas = readAll();
-        boolean cambio = tareas.removeIf(t -> t.identificador() == id);
-        if (cambio) writeAll(tareas);
-        return cambio;
+        // TODO: Eliminar la tarea y comunicar si existía.
+        throw new UnsupportedOperationException("Pendiente de implementar");
     }
 }
