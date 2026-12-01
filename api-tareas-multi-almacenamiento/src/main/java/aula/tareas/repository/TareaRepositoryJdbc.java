@@ -3,10 +3,11 @@ package aula.tareas.repository;
 import aula.tareas.modelo.Tarea;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.jdbc.core.JdbcTemplate;
+import org.springframework.jdbc.support.GeneratedKeyHolder;
 import org.springframework.stereotype.Repository;
 
-import java.util.List;
-import java.util.Optional;
+import java.sql.Statement;
+import java.util.*;
 
 @Repository
 @Qualifier("tareaRepositoryJdbc")
@@ -17,33 +18,30 @@ public class TareaRepositoryJdbc implements ITareaRepository {
         this.jdbc = jdbc;
     }
 
-    @Override
     public List<Tarea> findAll() {
-        // TODO: Recuperar las tareas de este almacenamiento.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return jdbc.query("SELECT id, titulo FROM tareas_jdbc", (rs, n) -> new Tarea(rs.getLong("id"), rs.getString("titulo")));
     }
 
-    @Override
     public Optional<Tarea> findById(long id) {
-        // TODO: Buscar una tarea por identificador.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return jdbc.query("SELECT id, titulo FROM tareas_jdbc WHERE id=?", (rs, n) -> new Tarea(rs.getLong("id"), rs.getString("titulo")), id).stream().findFirst();
     }
 
-    @Override
     public Tarea create(Tarea tarea) {
-        // TODO: Guardar la tarea nueva y devolverla con su identificador.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        GeneratedKeyHolder k = new GeneratedKeyHolder();
+        jdbc.update(c -> {
+            var p = c.prepareStatement("INSERT INTO tareas_jdbc(titulo) VALUES (?)", Statement.RETURN_GENERATED_KEYS);
+            p.setString(1, tarea.nombre());
+            return p;
+        }, k);
+        return new Tarea(Objects.requireNonNull(k.getKey()).longValue(), tarea.nombre());
     }
 
-    @Override
     public Optional<Tarea> update(Tarea tarea) {
-        // TODO: Actualizar una tarea existente.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        int n = jdbc.update("UPDATE tareas_jdbc SET titulo=? WHERE id=?", tarea.nombre(), tarea.identificador());
+        return n == 0 ? Optional.empty() : Optional.of(tarea);
     }
 
-    @Override
     public boolean delete(long id) {
-        // TODO: Eliminar la tarea y comunicar si existía.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return jdbc.update("DELETE FROM tareas_jdbc WHERE id=?", id) > 0;
     }
 }

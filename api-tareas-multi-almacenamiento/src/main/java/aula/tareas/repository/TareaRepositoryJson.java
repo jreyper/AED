@@ -1,13 +1,15 @@
 package aula.tareas.repository;
 
 import aula.tareas.modelo.Tarea;
-import org.springframework.beans.factory.annotation.Autowired;
+import aula.tareas.entity.TareaEntityJson;
+import aula.tareas.mapper.TareaMapperJson;
+import org.springframework.beans.factory.annotation.*;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Repository;
 import tools.jackson.databind.json.JsonMapper;
-import java.nio.file.Path;
-import java.util.List;
-import java.util.Optional;
+
+import java.nio.file.*;
+import java.util.*;
 
 @Repository
 @Qualifier("tareaRepositoryJson")
@@ -25,38 +27,54 @@ public class TareaRepositoryJson implements ITareaRepository {
         this.mapper = mapper;
     }
 
-    @Override
     public synchronized List<Tarea> findAll() {
-        // TODO: Recuperar las tareas de este almacenamiento.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        try {
+            if (!Files.exists(path) || Files.size(path) == 0) return new ArrayList<>();
+            TareaEntityJson[] datos = mapper.readValue(path.toFile(), TareaEntityJson[].class);
+            return Arrays.stream(datos).map(TareaMapperJson::toDomain).toList().stream().collect(java.util.stream.Collectors.toCollection(ArrayList::new));
+        } catch (Exception e) {
+            throw new RuntimeException(e);
+        }
     }
 
-    @Override
     public synchronized Optional<Tarea> findById(long id) {
-        // TODO: Buscar una tarea por identificador.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        return findAll().stream().filter(t -> t.identificador() == id).findFirst();
     }
 
-    @Override
     public synchronized Tarea create(Tarea tarea) {
-        // TODO: Guardar la tarea nueva y devolverla con su identificador.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        List<Tarea> l = findAll();
+        long id = l.stream().mapToLong(Tarea::identificador).max().orElse(0) + 1;
+        Tarea n = new Tarea(id, tarea.nombre());
+        l.add(n);
+        saveAll(l);
+        return n;
     }
 
-    @Override
     public synchronized Optional<Tarea> update(Tarea tarea) {
-        // TODO: Actualizar una tarea existente.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        List<Tarea> l = findAll();
+        for (int i = 0; i < l.size(); i++)
+            if (l.get(i).identificador().equals(tarea.identificador())) {
+                l.set(i, tarea);
+                saveAll(l);
+                return Optional.of(tarea);
+            }
+        return Optional.empty();
     }
 
-    @Override
     public synchronized boolean delete(long id) {
-        // TODO: Eliminar la tarea y comunicar si existía.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        List<Tarea> l = findAll();
+        boolean b = l.removeIf(t -> t.identificador() == id);
+        if (b) saveAll(l);
+        return b;
     }
 
     private void saveAll(List<Tarea> tareas) {
-        // TODO: Escribir la lista completa en el fichero.
-        throw new UnsupportedOperationException("Pendiente de implementar");
+        try {
+            Path parent = path.getParent();
+            if (parent != null) Files.createDirectories(parent);
+            mapper.writerWithDefaultPrettyPrinter().writeValue(path.toFile(), tareas.stream().map(TareaMapperJson::toEntity).toList());
+        } catch (Exception e) {
+            throw new RuntimeException(e);
+        }
     }
 }
