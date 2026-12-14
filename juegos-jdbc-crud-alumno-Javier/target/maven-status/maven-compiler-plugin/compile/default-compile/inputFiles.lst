@@ -1,0 +1,16 @@
+/mnt/c/Users/javie/Downloads/juegos-jdbc-crud-alumno-segun-practica/juegos-jdbc-crud-alumno/src/main/java/ies/puesto/juegos/JuegosApplication.java
+/mnt/c/Users/javie/Downloads/juegos-jdbc-crud-alumno-segun-practica/juegos-jdbc-crud-alumno/src/main/java/ies/puesto/juegos/api/JuegoRequest.java
+/mnt/c/Users/javie/Downloads/juegos-jdbc-crud-alumno-segun-practica/juegos-jdbc-crud-alumno/src/main/java/ies/puesto/juegos/api/JuegoResponse.java
+/mnt/c/Users/javie/Downloads/juegos-jdbc-crud-alumno-segun-practica/juegos-jdbc-crud-alumno/src/main/java/ies/puesto/juegos/controller/JuegoJdbcController.java
+/mnt/c/Users/javie/Downloads/juegos-jdbc-crud-alumno-segun-practica/juegos-jdbc-crud-alumno/src/main/java/ies/puesto/juegos/controller/ValidacionControllerAdvice.java
+/mnt/c/Users/javie/Downloads/juegos-jdbc-crud-alumno-segun-practica/juegos-jdbc-crud-alumno/src/main/java/ies/puesto/juegos/entity/JuegoEntity.java
+/mnt/c/Users/javie/Downloads/juegos-jdbc-crud-alumno-segun-practica/juegos-jdbc-crud-alumno/src/main/java/ies/puesto/juegos/mapper/JuegoApiMapper.java
+/mnt/c/Users/javie/Downloads/juegos-jdbc-crud-alumno-segun-practica/juegos-jdbc-crud-alumno/src/main/java/ies/puesto/juegos/mapper/JuegoDominioMapper.java
+/mnt/c/Users/javie/Downloads/juegos-jdbc-crud-alumno-segun-practica/juegos-jdbc-crud-alumno/src/main/java/ies/puesto/juegos/mapper/JuegoEntityMapper.java
+/mnt/c/Users/javie/Downloads/juegos-jdbc-crud-alumno-segun-practica/juegos-jdbc-crud-alumno/src/main/java/ies/puesto/juegos/mapper/JuegoRowMapper.java
+/mnt/c/Users/javie/Downloads/juegos-jdbc-crud-alumno-segun-practica/juegos-jdbc-crud-alumno/src/main/java/ies/puesto/juegos/model/DatosJuego.java
+/mnt/c/Users/javie/Downloads/juegos-jdbc-crud-alumno-segun-practica/juegos-jdbc-crud-alumno/src/main/java/ies/puesto/juegos/model/Juego.java
+/mnt/c/Users/javie/Downloads/juegos-jdbc-crud-alumno-segun-practica/juegos-jdbc-crud-alumno/src/main/java/ies/puesto/juegos/repository/IJuegoRepository.java
+/mnt/c/Users/javie/Downloads/juegos-jdbc-crud-alumno-segun-practica/juegos-jdbc-crud-alumno/src/main/java/ies/puesto/juegos/repository/JuegoJdbcRepository.java
+/mnt/c/Users/javie/Downloads/juegos-jdbc-crud-alumno-segun-practica/juegos-jdbc-crud-alumno/src/main/java/ies/puesto/juegos/service/IJuegoService.java
+/mnt/c/Users/javie/Downloads/juegos-jdbc-crud-alumno-segun-practica/juegos-jdbc-crud-alumno/src/main/java/ies/puesto/juegos/service/JuegoService.java
