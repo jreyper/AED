@@ -1,0 +1,28 @@
+-------------------------------------------------------------------------------
+Test set: ies.puesto.talleres.mapper.TallerEntityMapperTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 3, Skipped: 0, Time elapsed: 0.003 s <<< FAILURE! -- in ies.puesto.talleres.mapper.TallerEntityMapperTest
+ies.puesto.talleres.mapper.TallerEntityMapperTest.debeConservarLosSieteCamposAlConvertirAPojoDeDominio -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.UnsupportedOperationException: Pendiente de implementar
+	at ies.puesto.talleres.mapper.TallerEntityMapper.toDomain(TallerEntityMapper.java:17)
+	at ies.puesto.talleres.mapper.TallerEntityMapperTest.debeConservarLosSieteCamposAlConvertirAPojoDeDominio(TallerEntityMapperTest.java:32)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+ies.puesto.talleres.mapper.TallerEntityMapperTest.debeCrearUnaEntidadConLosSeisCamposYSinId -- Time elapsed: 0 s <<< ERROR!
+java.lang.UnsupportedOperationException: Pendiente de implementar
+	at ies.puesto.talleres.mapper.TallerEntityMapper.toEntity(TallerEntityMapper.java:13)
+	at ies.puesto.talleres.mapper.TallerEntityMapperTest.debeCrearUnaEntidadConLosSeisCamposYSinId(TallerEntityMapperTest.java:16)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+ies.puesto.talleres.mapper.TallerEntityMapperTest.debeActualizarLosSeisCamposSinTocarElId -- Time elapsed: 0 s <<< ERROR!
+java.lang.UnsupportedOperationException: Pendiente de implementar
+	at ies.puesto.talleres.mapper.TallerEntityMapper.actualizarEntidad(TallerEntityMapper.java:21)
+	at ies.puesto.talleres.mapper.TallerEntityMapperTest.debeActualizarLosSeisCamposSinTocarElId(TallerEntityMapperTest.java:41)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

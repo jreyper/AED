@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: ies.puesto.talleres.mapper.TallerDominioMapperTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.001 s <<< FAILURE! -- in ies.puesto.talleres.mapper.TallerDominioMapperTest
+ies.puesto.talleres.mapper.TallerDominioMapperTest.debeConstruirElTallerConElIdGenerado -- Time elapsed: 0 s <<< ERROR!
+java.lang.UnsupportedOperationException: Pendiente de implementar
+	at ies.puesto.talleres.mapper.TallerDominioMapper.aTaller(TallerDominioMapper.java:11)
+	at ies.puesto.talleres.mapper.TallerDominioMapperTest.debeConstruirElTallerConElIdGenerado(TallerDominioMapperTest.java:12)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

@@ -11,7 +11,7 @@ import javax.swing.tree.TreePath;
 
 
 public final class JuegoRowMapper implements RowMapper<Juego> {
-    
+
     @Override
     public Juego mapRow(ResultSet rs, int rowNum) throws SQLException {
         return new Juego(rs.getLong("id"), rs.getString("nombre"), rs.getString("categoria"), rs.getInt("precio_centimos"), rs.getInt("min_jugadores"), rs.getInt("max_jugadores"), rs.getInt("duracion_minutos"));
