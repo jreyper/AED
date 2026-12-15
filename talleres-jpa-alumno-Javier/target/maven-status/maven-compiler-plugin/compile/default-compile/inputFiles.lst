@@ -1,0 +1,15 @@
+/mnt/c/Users/javie/Downloads/talleres-jpa-alumno-resuelto (1)/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/TalleresApplication.java
+/mnt/c/Users/javie/Downloads/talleres-jpa-alumno-resuelto (1)/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/api/TallerRequest.java
+/mnt/c/Users/javie/Downloads/talleres-jpa-alumno-resuelto (1)/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/api/TallerResponse.java
+/mnt/c/Users/javie/Downloads/talleres-jpa-alumno-resuelto (1)/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/controller/TallerJpaController.java
+/mnt/c/Users/javie/Downloads/talleres-jpa-alumno-resuelto (1)/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/entity/TallerEntity.java
+/mnt/c/Users/javie/Downloads/talleres-jpa-alumno-resuelto (1)/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/mapper/TallerApiMapper.java
+/mnt/c/Users/javie/Downloads/talleres-jpa-alumno-resuelto (1)/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/mapper/TallerDominioMapper.java
+/mnt/c/Users/javie/Downloads/talleres-jpa-alumno-resuelto (1)/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/mapper/TallerEntityMapper.java
+/mnt/c/Users/javie/Downloads/talleres-jpa-alumno-resuelto (1)/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/model/DatosTaller.java
+/mnt/c/Users/javie/Downloads/talleres-jpa-alumno-resuelto (1)/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/model/Taller.java
+/mnt/c/Users/javie/Downloads/talleres-jpa-alumno-resuelto (1)/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/repository/ITallerRepository.java
+/mnt/c/Users/javie/Downloads/talleres-jpa-alumno-resuelto (1)/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/repository/TallerJpaRepository.java
+/mnt/c/Users/javie/Downloads/talleres-jpa-alumno-resuelto (1)/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/repository/TallerSpringDataRepository.java
+/mnt/c/Users/javie/Downloads/talleres-jpa-alumno-resuelto (1)/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/service/ITallerService.java
+/mnt/c/Users/javie/Downloads/talleres-jpa-alumno-resuelto (1)/talleres-jpa-alumno/src/main/java/ies/puesto/talleres/service/TallerService.java
