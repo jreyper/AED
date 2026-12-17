@@ -1,0 +1,68 @@
+-------------------------------------------------------------------------------
+Test set: ies.puesto.salas.service.SalaServiceTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 0, Errors: 8, Skipped: 0, Time elapsed: 0.012 s <<< FAILURE! -- in ies.puesto.salas.service.SalaServiceTest
+ies.puesto.salas.service.SalaServiceTest.debeDelegarLaActualizacionYPropagarLaAusencia -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.UnsupportedOperationException: Pendiente de implementar
+	at ies.puesto.salas.service.SalaService.actualizar(SalaService.java:38)
+	at ies.puesto.salas.service.SalaServiceTest.debeDelegarLaActualizacionYPropagarLaAusencia(SalaServiceTest.java:57)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+ies.puesto.salas.service.SalaServiceTest.debeDelegarLaBusquedaConTematicaYDuracion -- Time elapsed: 0 s <<< ERROR!
+java.lang.UnsupportedOperationException: Pendiente de implementar
+	at ies.puesto.salas.service.SalaService.buscarPorTematicaYDuracion(SalaService.java:53)
+	at ies.puesto.salas.service.SalaServiceTest.debeDelegarLaBusquedaConTematicaYDuracion(SalaServiceTest.java:86)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+ies.puesto.salas.service.SalaServiceTest.debeDelegarLaBusquedaPorNombreLiteral -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.UnsupportedOperationException: Pendiente de implementar
+	at ies.puesto.salas.service.SalaService.buscarPorNombre(SalaService.java:48)
+	at ies.puesto.salas.service.SalaServiceTest.debeDelegarLaBusquedaPorNombreLiteral(SalaServiceTest.java:77)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+ies.puesto.salas.service.SalaServiceTest.debeDelegarElListado -- Time elapsed: 0 s <<< ERROR!
+java.lang.UnsupportedOperationException: Pendiente de implementar
+	at ies.puesto.salas.service.SalaService.listar(SalaService.java:23)
+	at ies.puesto.salas.service.SalaServiceTest.debeDelegarElListado(SalaServiceTest.java:27)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+ies.puesto.salas.service.SalaServiceTest.debeConsultarPorIdYPropagarLaAusencia -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.UnsupportedOperationException: Pendiente de implementar
+	at ies.puesto.salas.service.SalaService.buscarPorId(SalaService.java:28)
+	at ies.puesto.salas.service.SalaServiceTest.debeConsultarPorIdYPropagarLaAusencia(SalaServiceTest.java:37)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+ies.puesto.salas.service.SalaServiceTest.debePropagarElResultadoDelBorrado -- Time elapsed: 0 s <<< ERROR!
+java.lang.UnsupportedOperationException: Pendiente de implementar
+	at ies.puesto.salas.service.SalaService.eliminar(SalaService.java:43)
+	at ies.puesto.salas.service.SalaServiceTest.debePropagarElResultadoDelBorrado(SalaServiceTest.java:66)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+ies.puesto.salas.service.SalaServiceTest.debeDelegarLaBusquedaIndividualConAmbosFiltros -- Time elapsed: 0 s <<< ERROR!
+java.lang.UnsupportedOperationException: Pendiente de implementar
+	at ies.puesto.salas.service.SalaService.buscarMasBarataParaGrupo(SalaService.java:58)
+	at ies.puesto.salas.service.SalaServiceTest.debeDelegarLaBusquedaIndividualConAmbosFiltros(SalaServiceTest.java:96)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+ies.puesto.salas.service.SalaServiceTest.debeCrearElSalaConLaClaveDelRepositorio -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.UnsupportedOperationException: Pendiente de implementar
+	at ies.puesto.salas.service.SalaService.crear(SalaService.java:33)
+	at ies.puesto.salas.service.SalaServiceTest.debeCrearElSalaConLaClaveDelRepositorio(SalaServiceTest.java:46)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

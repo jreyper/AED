@@ -1,0 +1,28 @@
+-------------------------------------------------------------------------------
+Test set: ies.puesto.salas.mapper.SalaEntityMapperTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 3, Skipped: 0, Time elapsed: 0.002 s <<< FAILURE! -- in ies.puesto.salas.mapper.SalaEntityMapperTest
+ies.puesto.salas.mapper.SalaEntityMapperTest.debeConservarLosSieteCamposAlConvertirAPojoDeDominio -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.UnsupportedOperationException: Pendiente de implementar
+	at ies.puesto.salas.mapper.SalaEntityMapper.toDomain(SalaEntityMapper.java:17)
+	at ies.puesto.salas.mapper.SalaEntityMapperTest.debeConservarLosSieteCamposAlConvertirAPojoDeDominio(SalaEntityMapperTest.java:32)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+ies.puesto.salas.mapper.SalaEntityMapperTest.debeCrearUnaEntidadConLosSeisCamposYSinId -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.UnsupportedOperationException: Pendiente de implementar
+	at ies.puesto.salas.mapper.SalaEntityMapper.toEntity(SalaEntityMapper.java:13)
+	at ies.puesto.salas.mapper.SalaEntityMapperTest.debeCrearUnaEntidadConLosSeisCamposYSinId(SalaEntityMapperTest.java:16)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+ies.puesto.salas.mapper.SalaEntityMapperTest.debeActualizarLosSeisCamposSinTocarElId -- Time elapsed: 0 s <<< ERROR!
+java.lang.UnsupportedOperationException: Pendiente de implementar
+	at ies.puesto.salas.mapper.SalaEntityMapper.actualizarEntidad(SalaEntityMapper.java:21)
+	at ies.puesto.salas.mapper.SalaEntityMapperTest.debeActualizarLosSeisCamposSinTocarElId(SalaEntityMapperTest.java:41)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

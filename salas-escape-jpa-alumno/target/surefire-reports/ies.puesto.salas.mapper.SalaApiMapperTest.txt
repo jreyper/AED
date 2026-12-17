@@ -1,0 +1,20 @@
+-------------------------------------------------------------------------------
+Test set: ies.puesto.salas.mapper.SalaApiMapperTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 0.002 s <<< FAILURE! -- in ies.puesto.salas.mapper.SalaApiMapperTest
+ies.puesto.salas.mapper.SalaApiMapperTest.debeConvertirLosSeisCamposDeLaPeticion -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.UnsupportedOperationException: Pendiente de implementar
+	at ies.puesto.salas.mapper.SalaApiMapper.toDomain(SalaApiMapper.java:13)
+	at ies.puesto.salas.mapper.SalaApiMapperTest.debeConvertirLosSeisCamposDeLaPeticion(SalaApiMapperTest.java:17)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+ies.puesto.salas.mapper.SalaApiMapperTest.debeConservarLosSieteCamposEnLaRespuesta -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.UnsupportedOperationException: Pendiente de implementar
+	at ies.puesto.salas.mapper.SalaApiMapper.toApi(SalaApiMapper.java:17)
+	at ies.puesto.salas.mapper.SalaApiMapperTest.debeConservarLosSieteCamposEnLaRespuesta(SalaApiMapperTest.java:24)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
